@@ -1,0 +1,50 @@
+# === General ===
+*.log
+*.env
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+.env.*
+.env
+.vscode/
+
+# === Python / FastAPI backend ===
+rohit-dayal-pdf-management/backend/.venv/
+rohit-dayal-pdf-management/backend/venv/
+rohit-dayal-pdf-management/backend/.mypy_cache/
+rohit-dayal-pdf-management/backend/.pytest_cache/
+rohit-dayal-pdf-management/backend/.ruff_cache/
+rohit-dayal-pdf-management/backend/.coverage
+rohit-dayal-pdf-management/backend/coverage.xml
+rohit-dayal-pdf-management/backend/uploads/
+
+# === js / React frontend ===
+rohit-dayal-pdf-management/frontend/node_modules/
+rohit-dayal-pdf-management/frontend/.next/
+rohit-dayal-pdf-management/frontend/.turbo/
+rohit-dayal-pdf-management/frontend/.parcel-cache/
+rohit-dayal-pdf-management/frontend/.eslintcache
+rohit-dayal-pdf-management/frontend/dist/
+rohit-dayal-pdf-management/frontend/build/
+rohit-dayal-pdf-management/frontend/yarn.lock
+rohit-dayal-pdf-management/frontend/package-lock
+
+**/node_modules/
+**/.next/
+**/.turbo/
+**/.parcel-cache/
+**/.eslintcache
+**/dist/
+**/build/
+**/yarn.lock
+**/package-lock.json
+
+# Terraform files
+**/.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+*.tfvars.json

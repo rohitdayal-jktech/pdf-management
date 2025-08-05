@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic[email]
+sqlalchemy[asyncio]
+asyncpg
+alembic
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+httpx
+python-dotenv
+PyMuPDF
+pydantic-settings>=2.0
+ollama
+google-generativeai
